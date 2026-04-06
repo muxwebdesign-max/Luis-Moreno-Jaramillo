@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Cookies — Luis Montero Jaramillo Abogado</title>
+  <meta name="description" content="Política de cookies del sitio web de Luis Montero Jaramillo. Qué son las cookies, qué tipos utilizamos y cómo gestionarlas." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://luismonterojaramillo.com/cookies.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230D0D0D'/><text y='72' x='50' text-anchor='middle' font-family='Georgia,serif' font-size='42' font-weight='400' fill='%23A68A64' letter-spacing='-2'>LMJ</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.875rem;
+    }
+    .cookie-table th {
+      font-size: 0.625rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--color-border);
+      text-align: left;
+      white-space: nowrap;
+    }
+    .cookie-table td {
+      padding: 0.875rem 1rem;
+      border-bottom: 1px solid var(--color-border);
+      color: var(--color-text-muted);
+      vertical-align: top;
+      line-height: 1.6;
+    }
+    .cookie-table tr:hover td {
+      background: rgba(166, 138, 100, 0.04);
+    }
+    .cookie-badge {
+      display: inline-block;
+      padding: 0.2em 0.6em;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 2px;
+    }
+    .cookie-badge--essential {
+      background: rgba(166, 138, 100, 0.15);
+      color: var(--color-gold);
+    }
+    .cookie-badge--analytics {
+      background: rgba(26, 26, 26, 0.06);
+      color: var(--color-text-muted);
+    }
+    .cookie-preferences {
+      background: var(--color-dark);
+      padding: 2.5rem;
+      margin: 2rem 0;
+    }
+    .cookie-pref__title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--color-text-light);
+      margin-bottom: 1rem;
+    }
+    .cookie-pref__item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--color-border-dark);
+    }
+    .cookie-pref__item:last-of-type {
+      border-bottom: none;
+    }
+    .cookie-pref__info {
+      flex: 1;
+      padding-right: 2rem;
+    }
+    .cookie-pref__name {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--color-text-light);
+      margin-bottom: 0.25rem;
+    }
+    .cookie-pref__desc {
+      font-size: 0.8125rem;
+      color: rgba(234, 234, 234, 0.45);
+      line-height: 1.55;
+    }
+    .toggle {
+      position: relative;
+      width: 44px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+    .toggle input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .toggle__slider {
+      position: absolute;
+      inset: 0;
+      background: rgba(234, 234, 234, 0.12);
+      border-radius: 24px;
+      cursor: none;
+      transition: background 0.3s ease;
+    }
+    .toggle__slider::before {
+      content: '';
+      position: absolute;
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background: rgba(234, 234, 234, 0.5);
+      border-radius: 50%;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .toggle input:checked + .toggle__slider {
+      background: var(--color-gold);
+    }
+    .toggle input:checked + .toggle__slider::before {
+      transform: translateX(20px);
+      background: white;
+    }
+    .toggle input:disabled + .toggle__slider {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    .cookie-pref__actions {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor" role="presentation" aria-hidden="true"></div>
+
+  <header class="header is-scrolled" role="banner">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo" aria-label="Volver al inicio">
+          <span class="header__logo-name">Luis Montero Jaramillo</span>
+          <span class="header__logo-title">abogado · el puerto de santa maría</span>
+        </a>
+        <nav class="header__nav" role="navigation" aria-label="Navegación principal">
+          <a href="index.html#trayectoria" class="nav__link">Trayectoria</a>
+          <a href="index.html#areas"       class="nav__link">Áreas</a>
+          <a href="index.html#contacto"    class="nav__link">Contacto</a>
+        </nav>
+        <a href="index.html#contacto" class="header__cta"><span>Consulta gratuita</span></a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Menú móvil" aria-hidden="true">
+    <ul class="mobile-menu__nav">
+      <li class="mobile-menu__item"><a href="index.html"             class="mobile-menu__link">Inicio</a></li>
+      <li class="mobile-menu__item"><a href="index.html#trayectoria" class="mobile-menu__link">Trayectoria</a></li>
+      <li class="mobile-menu__item"><a href="index.html#areas"       class="mobile-menu__link">Áreas</a></li>
+      <li class="mobile-menu__item"><a href="index.html#contacto"    class="mobile-menu__link">Contacto</a></li>
+    </ul>
+    <div class="mobile-menu__footer">
+      <a href="tel:+34672213029" class="mobile-menu__contact-info">672 21 30 29</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="legal-page">
+      <div class="container">
+
+        <div class="legal-page__hero">
+          <span class="section-label">Gestión de Cookies</span>
+          <h1 class="display-lg">Política de Cookies</h1>
+        </div>
+
+        <div class="legal-page__content">
+
+          <p>En cumplimiento de lo establecido en el artículo 22.2 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSI-CE), y del Reglamento (UE) 2016/679 (RGPD), le informamos sobre el uso de cookies en este sitio web.</p>
+
+          <h2>1. ¿Qué son las cookies?</h2>
+          <p>Las cookies son pequeños ficheros de texto que se almacenan en su dispositivo (ordenador, tablet o teléfono móvil) cuando visita una página web. Permiten al sitio web recordar sus acciones y preferencias durante un periodo de tiempo.</p>
+          <p>Las cookies no dañan su dispositivo ni contienen virus. Su finalidad es facilitar la navegación y mejorar la experiencia del usuario.</p>
+
+          <h2>2. Tipos de cookies que utilizamos</h2>
+
+          <h3>Cookies técnicas o esenciales</h3>
+          <p>Son estrictamente necesarias para el funcionamiento del sitio web. Sin ellas, determinados servicios o funcionalidades no estarían disponibles. No requieren consentimiento previo del usuario conforme a la normativa vigente.</p>
+
+          <h3>Cookies analíticas o de medición</h3>
+          <p>Permiten conocer el número de visitantes y el comportamiento de los usuarios en el sitio web. Toda la información que recogen es anónima y se utiliza exclusivamente para mejorar el funcionamiento del sitio. Requieren su consentimiento previo.</p>
+
+          <h2>3. Cookies específicas utilizadas en este sitio</h2>
+
+          <table class="cookie-table" role="table" aria-label="Tabla de cookies utilizadas">
+            <thead>
+              <tr>
+                <th scope="col">Nombre</th>
+                <th scope="col">Tipo</th>
+                <th scope="col">Duración</th>
+                <th scope="col">Finalidad</th>
+                <th scope="col">Titular</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>lmj_cookie_consent</code></td>
+                <td><span class="cookie-badge cookie-badge--essential">Esencial</span></td>
+                <td>1 año</td>
+                <td>Guarda la preferencia de consentimiento de cookies del usuario para no volver a mostrar el banner.</td>
+                <td>Propio</td>
+              </tr>
+              <tr>
+                <td><code>lenis_scroll</code></td>
+                <td><span class="cookie-badge cookie-badge--essential">Técnica</span></td>
+                <td>Sesión</td>
+                <td>Gestiona el estado del desplazamiento suave de la página (librería Lenis).</td>
+                <td>Propio</td>
+              </tr>
+              <tr>
+                <td><code>_ga</code></td>
+                <td><span class="cookie-badge cookie-badge--analytics">Analítica</span></td>
+                <td>2 años</td>
+                <td>Identifica usuarios únicos para estadísticas de Google Analytics. Solo se activa con su consentimiento.</td>
+                <td>Google LLC</td>
+              </tr>
+              <tr>
+                <td><code>_ga_*</code></td>
+                <td><span class="cookie-badge cookie-badge--analytics">Analítica</span></td>
+                <td>2 años</td>
+                <td>Almacena el estado de sesión de Google Analytics. Solo se activa con su consentimiento.</td>
+                <td>Google LLC</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>Las cookies analíticas de Google Analytics, en caso de ser activadas por el usuario, se gestionan con anonimización de IP habilitada y sin compartir datos con terceros para fines publicitarios.</p>
+
+          <h2>4. Configuración de sus preferencias de cookies</h2>
+          <p>Puede configurar sus preferencias de cookies en cualquier momento desde el panel a continuación. También puede retirar su consentimiento cuando lo desee sin que ello afecte a su navegación en el sitio.</p>
+
+          <!-- Panel de preferencias interactivo -->
+          <div class="cookie-preferences" role="group" aria-label="Configurar preferencias de cookies">
+            <p class="cookie-pref__title">Gestionar mis preferencias</p>
+
+            <div class="cookie-pref__item">
+              <div class="cookie-pref__info">
+                <p class="cookie-pref__name">Cookies esenciales</p>
+                <p class="cookie-pref__desc">Necesarias para el funcionamiento básico del sitio web. No pueden desactivarse.</p>
+              </div>
+              <label class="toggle" aria-label="Cookies esenciales (siempre activas)">
+                <input type="checkbox" checked disabled />
+                <span class="toggle__slider"></span>
+              </label>
+            </div>
+
+            <div class="cookie-pref__item">
+              <div class="cookie-pref__info">
+                <p class="cookie-pref__name">Cookies analíticas</p>
+                <p class="cookie-pref__desc">Nos ayudan a entender cómo interactúa con el sitio para mejorarlo. Toda la información es anónima.</p>
+              </div>
+              <label class="toggle" aria-label="Activar o desactivar cookies analíticas">
+                <input type="checkbox" id="toggle-analytics" />
+                <span class="toggle__slider"></span>
+              </label>
+            </div>
+
+            <div class="cookie-pref__actions">
+              <button class="btn btn--outline" id="save-preferences" style="font-size:0.6875rem; padding:0.875rem 1.75rem">
+                <span>Guardar preferencias</span>
+              </button>
+              <button class="btn btn--ghost" id="accept-all-cookies" style="font-size:0.6875rem; padding:0.875rem 1.75rem">
+                <span>Aceptar todas</span>
+              </button>
+            </div>
+          </div>
+
+          <h2>5. ¿Cómo gestionar las cookies desde el navegador?</h2>
+          <p>Además del panel anterior, puede configurar, bloquear o eliminar las cookies desde la configuración de su navegador. A continuación le facilitamos los enlaces a las instrucciones de los navegadores más comunes:</p>
+          <ul>
+            <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener noreferrer">Google Chrome</a></li>
+            <li><a href="https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitios-web-rastrear-preferencias" target="_blank" rel="noopener noreferrer">Mozilla Firefox</a></li>
+            <li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" target="_blank" rel="noopener noreferrer">Safari</a></li>
+            <li><a href="https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" rel="noopener noreferrer">Microsoft Edge</a></li>
+          </ul>
+          <p>Tenga en cuenta que deshabilitar determinadas cookies puede afectar al correcto funcionamiento del sitio web.</p>
+
+          <h2>6. Transferencias internacionales</h2>
+          <p>Las cookies analíticas de Google Analytics pueden implicar la transferencia de datos a servidores de Google LLC ubicados en Estados Unidos. Google LLC está adherida al <em>Data Privacy Framework</em> (anteriormente Privacy Shield), lo que garantiza un nivel adecuado de protección conforme al RGPD.</p>
+
+          <h2>7. Actualizaciones de la Política de Cookies</h2>
+          <p>Esta Política de Cookies puede ser modificada para adaptarse a cambios normativos o actualizaciones en el uso de cookies. La fecha de última actualización se indica a continuación.</p>
+          <p><strong>Última actualización:</strong> Enero 2026</p>
+
+          <div class="legal-page__back">
+            <a href="index.html" class="btn btn--ghost"><span>← Volver al inicio</span></a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copyright">© <span data-year></span> Luis Montero Jaramillo. Todos los derechos reservados.</p>
+        <nav class="footer__legal-links" aria-label="Páginas legales">
+          <a href="aviso-legal.html" class="footer__legal-link">Aviso Legal</a>
+          <a href="privacidad.html"  class="footer__legal-link">Privacidad</a>
+          <a href="cookies.html"     class="footer__legal-link">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+  <script>
+    // Lógica de preferencias en la página de cookies
+    document.addEventListener('DOMContentLoaded', () => {
+      const COOKIE_KEY = 'lmj_cookie_consent';
+      const consent = localStorage.getItem(COOKIE_KEY);
+      const toggle = document.getElementById('toggle-analytics');
+
+      if (toggle && consent === 'all') toggle.checked = true;
+
+      document.getElementById('save-preferences')?.addEventListener('click', () => {
+        const value = toggle?.checked ? 'all' : 'essential';
+        localStorage.setItem(COOKIE_KEY, value);
+        const btn = document.getElementById('save-preferences');
+        if (btn) {
+          btn.querySelector('span').textContent = '✓ Preferencias guardadas';
+          setTimeout(() => {
+            btn.querySelector('span').textContent = 'Guardar preferencias';
+          }, 2500);
+        }
+      });
+
+      document.getElementById('accept-all-cookies')?.addEventListener('click', () => {
+        if (toggle) toggle.checked = true;
+        localStorage.setItem(COOKIE_KEY, 'all');
+        const btn = document.getElementById('accept-all-cookies');
+        if (btn) {
+          btn.querySelector('span').textContent = '✓ Todas aceptadas';
+          setTimeout(() => {
+            btn.querySelector('span').textContent = 'Aceptar todas';
+          }, 2500);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
